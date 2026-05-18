@@ -1,0 +1,238 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "Lato", sans-serif;
+}
+#log {
+  height: 60px;
+}
+header {
+  margin-left: 100px;
+}
+/* child selectr */
+header > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* discentent selctr */
+header ul {
+  display: flex;
+  gap: 50px;
+  list-style: none;
+  margin-right: 30px;
+}
+header a {
+  text-decoration: none;
+  font-size: 25px;
+  color: black;
+}
+header a:hover {
+  color: brown;
+  text-decoration: underline;
+}
+#home {
+  margin-left: 100px;
+  margin-top: 250px;
+  position: relative;
+}
+#homeimage{
+  position: absolute;
+  width:60%;
+  height: 70vh;
+  right: 0;
+}
+#homeimage img{
+  position: absolute;
+  height: 100%;
+  top: -400px;
+  left: 155px;
+
+
+}
+#home h1 {
+  font-family: "Cause", cursive;
+  margin-bottom: 40px;
+}
+#homecontents {
+  width: 35%;
+}
+
+
+
+
+#home p {
+  font-size: large;
+  text-align: justify;
+  /* insted of giving mt and bt */
+  margin: 40px 0px;
+}
+#home a {
+  text-decoration: none;
+  color: white;
+  background-color: black;
+  padding: 8px;
+  border-radius: 7px;
+  
+}
+
+#about {
+  margin-left: 100px;
+  margin-top: 100px;
+}
+.headingcontainer {
+  text-align: center;
+}
+.headingcontainer h3 {
+  color: green;
+}
+#aboutcontainer {
+  display: flex;
+  align-items: center;
+}
+#aboutimage img {
+  width: 80%;
+}
+#aboutcontents ul {
+  list-style: none;
+}
+#aboutcontents li {
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+#aboutcontents p {
+  font-weight: bold;
+  text-align: justify;
+  margin-right: 30px;
+  margin-bottom: 30px;
+  font-size: large;
+}
+#skills {
+  margin-left: 100px;
+  margin-top: 100px;
+}
+#skillcontainer{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  
+}
+.chartcontainer{
+  display:flex ;
+  justify-content: space-between;
+  position: relative;
+  
+}
+.basebar{
+  height: 7px;
+  width: 100%;
+  background-color: black;
+  position: absolute;
+  top: 29px;
+  border-radius: 5px;
+
+
+}
+#htmlbar{
+  height: 7px;
+  width: 89%;
+  background-color: orange;
+  position: absolute;
+  top: 29px;
+  border-radius: 5px;
+
+}
+#cssbar{
+  height: 7px;
+  width: 82%;
+  background-color: orange;
+  position: absolute;
+  top: 29px;
+  border-radius: 5px;
+}
+#javabar{
+  height: 7px;
+  width: 83%;
+  background-color: orange;
+  position: absolute;
+  top: 29px;
+  border-radius: 5px;
+}
+#reactbar{
+  height: 7px;
+  width: 85%;
+  background-color: orange;
+  position: absolute;
+  top: 29px;
+  border-radius: 5px;
+}
+#contact{
+  margin-left: 100px;
+  margin-top: 100px;
+
+}
+#iconcontainer{
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 20px; 
+}
+  .eachicon>a{
+    font-size: 40px;
+    color: black;
+  }
+  .eachicon{
+    padding: 10px;
+  }
+  .eachicon:hover{
+    background-image: linear-gradient(45deg,red,yellow,orange);
+    
+    border-radius: 50%;
+    animation-name: myanim;
+    animation-duration: 3s;
+  }
+  footer p{
+    text-align: center;
+    margin-left: 50px;
+    margin-top: 40px;
+    font-size: large;
+    font-weight: bold;
+  }
+.eachicon:hover a{
+  color: beige;
+}
+@keyframes myanim{
+  0%{
+    transform: rotate(30deg);
+    background-image: linear-gradient(60deg,pink,purple,blue);
+  }
+  25%{
+    transform: rotate(-30deg);
+    background-image: linear-gradient(90deg,red,yellow,orange);
+  }
+  50%{
+    transform: rotate(30deg);
+    background-image: linear-gradient(120deg,pink,purple,blue);
+  }
+  75%{
+    transform: rotate(-30deg);
+    background-image: linear-gradient(160deg,red,yellow,orange);
+  }
+  100%{
+    transform: rotate(30deg);
+    background-image: linear-gradient(180deg,pink,purple,blue);
+  }
+}
+ ::-webkit-scrollbar{
+  width: 10px;
+}
+::-webkit-scrollbar-track{
+  background-color: bisque;
+}
+::-webkit-scrollbar-thumb{
+  background-color: olive;
+}
+html{
+  scroll-behavior: smooth;
+}

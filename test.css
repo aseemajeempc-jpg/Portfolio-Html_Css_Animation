@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+     font-family: "Cause", cursive;
+}
+#logo{
+    width: 50px;
+}
+header{
+    margin-left:100px;
+}
+header>div{
+    display: flex;
+    justify-content:space-between ;
+    align-items: center;
+}
+header ul{
+    display: flex;
+    gap: 50px;
+    margin-right: 30px;
+    list-style: none;
+}
+header a{
+    text-decoration: none;
+    font-size: 25px;
+    color: black;
+    
+}
+header a:hover{
+    color: brown;
+    text-decoration: underline;
+}
+#home{
+    margin: 100px;
+    margin-top: 250px;
+}
+#home h1{
+font-family: "Nunito", sans-serif;
+}
+#homecontents{
+    width: 35%;
+}
+#home p {
+  font-size: large;
+  text-align: justify;
+  margin: 40px 0px;
+}
+#home a{
+    text-decoration: none;
+    
+    color: white;
+    background-color: black;
+    padding: 8px;
+    border-radius: 7px;
+}
+#about{
+    margin-left: 100px;
+    margin-top: 100px;
+}
+.headingcontainer{
+    text-align: center;
+}
+.headingcontainer h3{
+    color: green;
+}
+#aboutcontainer{
+    display: flex;
+    align-items: center;
+}
+#aboutimage img{
+    width: 80%;
+}
+#aboutcontents li{
+    list-style: none;
+}
+#aboutcontents li {
+  font-weight: bold;
+  margin-bottom: 2px;
+}
+
+#aboutcontents p {
+  font-weight: bold;
+  text-align: justify;
+  margin-right: 30px;
+  margin-bottom: 30px;
+  font-size: large;
+}
+#skills {
+  margin-left: 100px;
+  margin-top: 100px;
+}
+#skillcontainer{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+}
+.chartcontainer{
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+.basebar{
+    height: 7px;
+    width: 100%;
+}
